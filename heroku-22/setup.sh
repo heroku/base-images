@@ -145,7 +145,7 @@ packages=(
   openssh-server
   patch
   poppler-utils
-  postgresql-client-18
+  postgresql-client-19
   python-is-python3
   python3
   rename

@@ -116,7 +116,7 @@ packages=(
   openssh-server # Used by Heroku Exec.
   patch
   poppler-utils # For Rails Active Storage Previews PDF support.
-  postgresql-client-18 # We need `psql` (and not just libpq) for Shield DB workflows (where connections are only possible from the dyno).
+  postgresql-client-19 # We need `psql` (and not just libpq) for Shield DB workflows (where connections are only possible from the dyno).
   rsync
   socat
   tar

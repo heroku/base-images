@@ -565,7 +565,7 @@ pinentry-curses
 pkg-config
 poppler-data
 poppler-utils
-postgresql-client-18
+postgresql-client-19
 postgresql-client-common
 procps
 python-is-python3
